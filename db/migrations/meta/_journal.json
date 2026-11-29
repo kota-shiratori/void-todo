@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795875286387,
+      "tag": "20261128141446_bumpy_satana",
+      "breakpoints": true
+    }
+  ]
+}
